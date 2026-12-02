@@ -2,6 +2,7 @@
   "expo": {
     "name": "EquiHealth",
     "slug": "equihealth-mobile",
+    "scheme": "equihealth",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
@@ -11,11 +12,26 @@
     ],
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.equihealth.mobile"
+      "bundleIdentifier": "com.equihealth.mobile",
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.equihealth.mobile",
+      "googleServicesFile": "./google-services.json"
     },
     "plugins": [
+      "expo-dev-client",
       "expo-notifications",
-      "expo-font"
-    ]
+      "expo-font",
+      "expo-web-browser"
+    ],
+    "owner": "gz444s-team",
+    "extra": {
+      "eas": {
+        "projectId": "5b405279-362e-4858-af05-e2e9cb2b7094"
+      }
+    }
   }
 }

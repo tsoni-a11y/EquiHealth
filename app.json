@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "EquiHealth",
@@ -8,7 +9,8 @@
     "userInterfaceStyle": "light",
     "platforms": [
       "ios",
-      "android"
+      "android",
+      "web"
     ],
     "ios": {
       "supportsTablet": true,
